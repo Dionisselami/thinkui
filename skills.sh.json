@@ -15,6 +15,13 @@
       "skills": [
         "thinkui-anti-slop"
       ]
+    },
+    {
+      "title": "Design with taste",
+      "description": "Standalone taste rules for hierarchy, spacing, colour, states and content that work right after install, with optional real-product references from the ThinkUI server.",
+      "skills": [
+        "thinkui-ui-taste"
+      ]
     }
   ]
 }

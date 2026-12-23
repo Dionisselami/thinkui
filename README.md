@@ -14,6 +14,7 @@ It is evidence for a design decision. It is not a component library to copy out 
 - **Website:** [thinkui.xyz](https://thinkui.xyz)
 - **Agent skills:** `npx skills add https://thinkui.xyz --skill thinkui -y`
 - **Anti-slop gate:** `npx skills add Dionisselami/thinkui --skill thinkui-anti-slop -y`
+- **UI taste:** `npx skills add Dionisselami/thinkui --skill thinkui-ui-taste -y`
 
 No local install, no package, no daemon. One URL and one header.
 
@@ -97,12 +98,13 @@ npx skills add https://thinkui.xyz --skill thinkui -y
 Installs `.agents/skills/thinkui/SKILL.md`. Also installable from this repo:
 `npx skills add Dionisselami/thinkui`.
 
-Two skills live in this repo:
+Three skills live in this repo:
 
 | Skill | What it does |
 |---|---|
 | `thinkui` | The habit of asking the corpus for evidence before designing. |
 | `thinkui-anti-slop` | The finish gate for UI: evidence call, four states, real content, one winning element, tokens, then six checks before you call it done. |
+| `thinkui-ui-taste` | Standalone UI taste rules: one winning element, type and spacing scales, colour with a job, states, real content, consistent components, purposeful motion, then a render you look at. Works with no account; checks decisions against real product screens when the ThinkUI server is connected. |
 
 ```
 npx skills add Dionisselami/thinkui-anti-slop -y
