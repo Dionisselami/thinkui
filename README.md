@@ -122,13 +122,15 @@ an honest gap into an invented answer.
 
 ## Pricing (USD)
 
+New users start with a 3-day free trial on the Monthly plan. A card is required, and cancelling before the trial ends avoids the first charge.
+
 | Plan | Price | Billing | What you get |
 |---|---|---|---|
-| Starter | $9.99 | monthly, cancel anytime | unlimited tool calls, all five tools, components/icons/materials, email support |
-| Pro | $19.99 | monthly, cancel anytime | everything in Starter plus priority support and priority when new sources are added |
-| Lifetime | $190 | one-time, never renews | everything in Pro, permanent access |
+| Monthly | $7.99 | monthly, cancel anytime; starts with a 3-day free trial (card required) | unlimited tool calls, all five tools, components/icons/materials |
+| Pro | $15.99 | monthly, cancel anytime | everything in Monthly plus full code for all 36 UI animations |
+| Lifetime | $152 | one-time, never renews | everything in Pro, permanent access |
 
-The library and the tools are identical on every plan. Current prices and terms live at
+Current prices and terms live at
 [thinkui.xyz/pricing](https://thinkui.xyz/pricing).
 
 ## Library
