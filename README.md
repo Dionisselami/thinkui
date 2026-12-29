@@ -1,5 +1,7 @@
 # ThinkUI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dionisselami-thinkui-ba8d858e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dionisselami-thinkui-ba8d858e)
+
 **Interface references your coding agent can actually use — over MCP.**
 
 ThinkUI is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that answers one
