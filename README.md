@@ -1,5 +1,15 @@
 # ThinkUI
 
+ThinkUI is an MCP server that gives coding agents screens, components, animations, flows, and color pairings from real products.
+
+<p align="center">
+  <a href="https://thinkui.xyz/?utm_source=github&amp;utm_medium=readme"><img src="assets/demo.gif" alt="ThinkUI demo" width="800"></a>
+</p>
+
+<p align="center">
+  <a href="https://thinkui.xyz/?utm_source=github&amp;utm_medium=readme"><img src="assets/try-it.png" alt="Try it → thinkui.xyz" width="320" height="64"></a>
+</p>
+
 **Interface references your coding agent can actually use — over MCP.**
 
 ThinkUI is a hosted [Model Context Protocol](https://modelcontextprotocol.io) server that answers one
